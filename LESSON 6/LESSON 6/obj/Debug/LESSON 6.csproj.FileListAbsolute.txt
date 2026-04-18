@@ -1,0 +1,10 @@
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\bin\Debug\LESSON 6.exe.config
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\bin\Debug\LESSON 6.exe
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\bin\Debug\LESSON 6.pdb
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\obj\Debug\LESSON 6.csproj.AssemblyReference.cache
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\obj\Debug\LESSON_6.Properties.Resources.resources
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\obj\Debug\LESSON 6.csproj.GenerateResource.cache
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\obj\Debug\LESSON 6.csproj.CoreCompileInputs.cache
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\obj\Debug\LESSON 6.exe
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\obj\Debug\LESSON 6.pdb
+C:\Users\Chloie\Desktop\LESSON 6\LESSON 6\obj\Debug\LESSON_6.Form1.resources
